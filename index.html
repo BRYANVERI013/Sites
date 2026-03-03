@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eq. Surdos Pipeiros</title>
+    
+    <link rel="icon" type="image/jpeg" href="https://ibb.co/XZ88D3DJ">
+
+    <meta property="og:title" content="Eq. Surdos Pipeiros - O céu é o limite">
+    <meta property="og:description" content="Representando a comunidade no céu. Confira nossa galeria de pipas.">
+    <meta property="og:image" content="./image/equipesurdos.jpg">
+    <meta property="og:type" content="website">
+
+    <style>
+        /* CONFIGURAÇÕES GERAIS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* CABEÇALHO E MENU */
+        header {
+            background-color: #111;
+            padding: 1rem 5%;
+            border-bottom: 3px solid #ff6600;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .logo span {
+            color: #ff6600;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ff6600;
+        }
+
+        /* BANNER PRINCIPAL (HERO) */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://ibb.co/XZ88D3DJ') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: #ff6600;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ff6600;
+            color: #000;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #fff;
+            transform: scale(1.05);
+        }
+
+        /* SEÇÕES DE CONTEÚDO */
+        .container {
+            padding: 60px 5%;
+        }
+
+        .bg-dark {
+            background-color: #0a0a0a;
+        }
+
+        h2 {
+            text-align: center;
+            color: #ff6600;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            font-size: 2rem;
+        }
+
+        /* GRID DE IMAGENS */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #ff6600;
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        /* SEÇÃO DE FOTOS DESTAQUE */
+        .foto-destaque {
+            max-width: 900px;
+            margin: 0 auto;
+            border: 3px solid #ff6600;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .foto-destaque img {
+            width: 100%;
+            display: block;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        .foto-destaque:hover {
+            box-shadow: 0 0 20px rgba(255, 102, 0, 0.4);
+        }
+
+        /* RODAPÉ */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #000;
+            border-top: 1px solid #333;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Eq. Surdos<span> Pipeiros</span></div>
+            <ul>
+                <li><a href="#galeria">Imagens</a></li>
+                <li><a href="#fotos-festivais">Festivais</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>A ARTE DE EMPINAR</h1>
+            <p>Representando a comunidade no céu. Pipas, linhas e acessórios.</p>
+            <a href="#galeria" class="btn">Ver Modelos</a>
+        </div>
+    </section>
+
+    <main>
+        <section id="galeria" class="container">
+            <h2>Galeria de Pipas</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://i.ibb.co/bMngvxBj/pipasholanda.jpg" alt="Pipa Russia">
+                    <p>Pipa Da Russia</p>
+                </div>
+                <div class="card">
+                    <img src="https://i.ibb.co/RTWSqd5s/pipas3.jpg" alt="Pipa Combate">
+                    <p>Pipa de Combate</p>
+                </div>
+                <div class="card">
+                    <img src="https://i.ibb.co/24FMvzR/pipas70cm.jpg" alt="Pipa 70cm">
+                    <p>Pipas de 70cm</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="fotos-festivais" class="container bg-dark">
+            <h2>Destaques da Equipe</h2>
+            <div class="foto-destaque">
+                <img src="https://i.ibb.co/23rTjjfY/grupopipa.jpg" alt="Grupo Pipeiros">
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <p>&copy; 2026 Eq. Surdos Pipeiros - O céu é o limite.</p>
+    </footer>
+
+</body>
+</html>
